@@ -7,7 +7,7 @@
 
 ## 💼 Skills  
 
-- Programming Languages: Java, C, Python, MERN  
+- Programming Languages: Java, C, Python, C++  
 - Data Structures and Algorithms (DSA)  
 - Problem Solving  
 - Touch Typing  
